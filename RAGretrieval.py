@@ -4,8 +4,6 @@ from langchain_mongodb import MongoDBAtlasVectorSearch
 
 client=MongoClient("mongodb+srv://jagrutipmeghnathi_db_user:qwerty1qwerty2@cluster0.bcvfarl.mongodb.net/?appName=Cluster0")
 
-api_key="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"
-
 db=client["LDRPRag"]
 collection=db["textDoc"]
 embeddings=OpenAIEmbeddings(api_key=api_key)
